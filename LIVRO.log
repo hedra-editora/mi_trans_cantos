@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.21.0 (TeX Live 2025)  (format=lualatex 2025.8.6)  31 JUL 2026 13:40
+This is LuaHBTeX, Version 1.21.0 (TeX Live 2025)  (format=lualatex 2025.8.6)  31 JUL 2026 15:32
  restricted system commands enabled.
 **LIVRO.tex
 (./LIVRO.tex
@@ -1870,7 +1870,7 @@ LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 )
 
 Here is how much of LuaTeX's memory you used:
- 25389 strings out of 475506
+ 25391 strings out of 475506
  156333,1373583 words of node,token memory allocated
  4684 words of node memory still in use:
    7 hlist, 1 vlist, 1 rule, 72 disc, 1 local_par, 12 glue, 6 kern, 1 penalty, 1
@@ -1878,8 +1878,8 @@ Here is how much of LuaTeX's memory you used:
 pe, 5 write, 4 pdf_colorstack nodes
    avail lists: 1:7,2:22717,3:531,4:249,5:1186,6:196,7:7441,8:3,9:861,10:32,11:5
 79
- 47676 multiletter control sequences out of 65536+600000
- 105 fonts using 24790639 bytes
+ 47678 multiletter control sequences out of 65536+600000
+ 106 fonts using 25347927 bytes
  85i,16n,99p,1375b,652s stack positions out of 10000i,1000n,20000p,200000b,200000s
 {/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/adforn/OrnementsADF.enc}</Sy
 stem/Library/Fonts/Supplemental/Times New Roman.ttf></usr/local/texlive/2025/tex
@@ -1891,7 +1891,7 @@ onts/Formular-bold-mi.otf></usr/local/texlive/2025/texmf-dist/fonts/opentype/pub
 lic/lm/lmmono8-regular.otf></usr/local/texlive/2025/texmf-dist/fonts/type1/arkan
 dis/adforn/OrnementsADF.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/publ
 ic/amsfonts/latxfont/lcirclew.pfb>
-Output written on LIVRO.pdf (88 pages, 708195 bytes).
+Output written on LIVRO.pdf (88 pages, 712031 bytes).
 
 PDF statistics: 342 PDF objects out of 1000 (max. 8388607)
  225 compressed objects within 3 object streams
