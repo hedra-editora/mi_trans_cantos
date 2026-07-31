@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.21.0 (TeX Live 2025)  (format=lualatex 2025.3.14)  25 JUN 2026 12:27
+This is LuaHBTeX, Version 1.21.0 (TeX Live 2025)  (format=lualatex 2025.8.6)  31 JUL 2026 13:40
  restricted system commands enabled.
 **LIVRO.tex
 (./LIVRO.tex
@@ -8,8 +8,8 @@ Lua module: luaotfload 2024-12-03 v3.29 Lua based OpenType font support
 Lua module: lualibs 2023-07-13 v2.76 ConTeXt Lua standard libraries.
 Lua module: lualibs-extended 2023-07-13 v2.76 ConTeXt Lua libraries -- extended 
 collection.
-luaotfload | conf : Root cache directory is "/Users/ana.appy/Library/texlive/202
-5/texmf-var/luatex-cache/generic/names".
+luaotfload | conf : Root cache directory is "/Users/luanmaitan/Library/texlive/2
+025/texmf-var/luatex-cache/generic/names".
 luaotfload | init : Loading fontloader "fontloader-2023-12-28.lua" from kpse-res
 olved path "/usr/local/texlive/2025/texmf-dist/tex/luatex/luaotfload/fontloader-
 2023-12-28.lua".
@@ -20,8 +20,8 @@ Inserting `luaotfload.node_processor' in `hpack_filter'.
 Inserting `luaotfload.glyph_stream' in `glyph_stream_provider'.
 Inserting `luaotfload.define_font' in `define_font'.
 Lua-only attribute luaotfload_color_attribute = 2
-luaotfload | conf : Root cache directory is "/Users/ana.appy/Library/texlive/202
-5/texmf-var/luatex-cache/generic/names".
+luaotfload | conf : Root cache directory is "/Users/luanmaitan/Library/texlive/2
+025/texmf-var/luatex-cache/generic/names".
 Inserting `luaotfload.harf.strip_prefix' in `find_opentype_file'.
 Inserting `luaotfload.harf.strip_prefix' in `find_truetype_file'.
 Removing  `luaotfload.glyph_stream' from `glyph_stream_provider'.
@@ -76,8 +76,8 @@ Package: iftex 2024/12/12 v1.0g TeX engine tests
 
 (/usr/local/texlive/2025/texmf-dist/tex/latex/memoir/mem11.clo
 File: mem11.clo 2022/07/29 v0.5 memoir class 11pt size option
-luaotfload | db : Font names database loaded from /Users/ana.appy/Library/texliv
-e/2025/texmf-var/luatex-cache/generic/names/luaotfload-names.luc.gz)
+luaotfload | db : Font names database loaded from /Users/luanmaitan/Library/texl
+ive/2025/texmf-var/luatex-cache/generic/names/luaotfload-names.luc.gz)
 \binding=\skip54
 \spinemargin=\skip55
 \foremargin=\skip56
@@ -1135,8 +1135,8 @@ uage=dflt;"
 (fontspec)             <->"[Formular-bold-mi.otf]:mode=node;script=latn;languag
 e=dflt;"
 
-luaotfload | cache : Lookup cache loaded from /Users/ana.appy/Library/texlive/20
-25/texmf-var/luatex-cache/generic/names/luaotfload-lookup-cache.luc.
+luaotfload | cache : Lookup cache loaded from /Users/luanmaitan/Library/texlive/
+2025/texmf-var/luatex-cache/generic/names/luaotfload-lookup-cache.luc.
 
 Package fontspec Info: 
 (fontspec)             Could not resolve font "Formular Light/BI" (it probably
@@ -1456,19 +1456,10 @@ Package fontspec Info:
 (fontspec)             Roman:mode=node;script=latn;language=dflt;"
 (fontspec)             - 'bold' (b/n) with NFSS spec.: <->"name:Times New
 (fontspec)             Roman/B:mode=node;script=latn;language=dflt;"
-(fontspec)             - 'bold small caps'  (b/sc) with NFSS spec.:
-(fontspec)             <->"name:Times New
-(fontspec)             Roman/B:mode=node;script=latn;language=dflt;+smcp;"
 (fontspec)             - 'italic' (m/it) with NFSS spec.: <->"name:Times New
 (fontspec)             Roman/I:mode=node;script=latn;language=dflt;"
-(fontspec)             - 'italic small caps'  (m/scit) with NFSS spec.:
-(fontspec)             <->"name:Times New
-(fontspec)             Roman/I:mode=node;script=latn;language=dflt;+smcp;"
 (fontspec)             - 'bold italic' (b/it) with NFSS spec.: <->"name:Times
 (fontspec)             New Roman/BI:mode=node;script=latn;language=dflt;"
-(fontspec)             - 'bold italic small caps'  (b/scit) with NFSS spec.:
-(fontspec)             <->"name:Times New
-(fontspec)             Roman/BI:mode=node;script=latn;language=dflt;+smcp;"
 
 Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `TimesNewRoman' (encoding: TU).
@@ -1879,7 +1870,7 @@ LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 )
 
 Here is how much of LuaTeX's memory you used:
- 25397 strings out of 475506
+ 25389 strings out of 475506
  156333,1373583 words of node,token memory allocated
  4684 words of node memory still in use:
    7 hlist, 1 vlist, 1 rule, 72 disc, 1 local_par, 12 glue, 6 kern, 1 penalty, 1
@@ -1887,20 +1878,20 @@ Here is how much of LuaTeX's memory you used:
 pe, 5 write, 4 pdf_colorstack nodes
    avail lists: 1:7,2:22717,3:531,4:249,5:1186,6:196,7:7441,8:3,9:861,10:32,11:5
 79
- 47684 multiletter control sequences out of 65536+600000
- 105 fonts using 25384879 bytes
+ 47676 multiletter control sequences out of 65536+600000
+ 105 fonts using 24790639 bytes
  85i,16n,99p,1375b,652s stack positions out of 10000i,1000n,20000p,200000b,200000s
-{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/adforn/OrnementsADF.enc}</Us
-ers/ana.appy/Library/Fonts/Times New Roman.ttf></usr/local/texlive/2025/texmf-di
-st/fonts/opentype/public/libertine/LinLibertine_R.otf></usr/local/texlive/2025/t
-exmf-dist/fonts/opentype/public/libertine/LinLibertine_RB.otf></usr/local/texliv
-e/2025/texmf-dist/fonts/opentype/public/libertine/LinLibertine_RI.otf></Users/an
-a.appy/Library/Fonts/Formular-regular-mi.otf></Users/ana.appy/Library/Fonts/Form
-ular-bold-mi.otf></usr/local/texlive/2025/texmf-dist/fonts/opentype/public/lm/lm
-mono8-regular.otf></usr/local/texlive/2025/texmf-dist/fonts/type1/arkandis/adfor
-n/OrnementsADF.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfon
-ts/latxfont/lcirclew.pfb>
-Output written on LIVRO.pdf (88 pages, 708045 bytes).
+{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/adforn/OrnementsADF.enc}</Sy
+stem/Library/Fonts/Supplemental/Times New Roman.ttf></usr/local/texlive/2025/tex
+mf-dist/fonts/opentype/public/libertine/LinLibertine_R.otf></usr/local/texlive/2
+025/texmf-dist/fonts/opentype/public/libertine/LinLibertine_RB.otf></usr/local/t
+exlive/2025/texmf-dist/fonts/opentype/public/libertine/LinLibertine_RI.otf></Use
+rs/luanmaitan/Library/Fonts/Formular-regular-mi.otf></Users/luanmaitan/Library/F
+onts/Formular-bold-mi.otf></usr/local/texlive/2025/texmf-dist/fonts/opentype/pub
+lic/lm/lmmono8-regular.otf></usr/local/texlive/2025/texmf-dist/fonts/type1/arkan
+dis/adforn/OrnementsADF.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/publ
+ic/amsfonts/latxfont/lcirclew.pfb>
+Output written on LIVRO.pdf (88 pages, 708195 bytes).
 
 PDF statistics: 342 PDF objects out of 1000 (max. 8388607)
  225 compressed objects within 3 object streams

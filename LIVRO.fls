@@ -1,4 +1,4 @@
-PWD /Users/ana.appy/Documents/Ana Laura/HEDRA/Mundo Indígena/mi_trans_cantos
+PWD /Users/luanmaitan/Documents/latex/mi_trans_cantos
 INPUT /usr/local/texlive/2025/texmf-var/web2c/luahbtex/lualatex.fmt
 INPUT ./LIVRO.tex
 OUTPUT LIVRO.log
@@ -15,7 +15,7 @@ INPUT /usr/local/texlive/2025/texmf-dist/tex/luatex/lualibs/lualibs-extended.lua
 INPUT /usr/local/texlive/2025/texmf-dist/tex/luatex/lualibs/lualibs-extended-merged.lua
 INPUT /usr/local/texlive/2025/texmf-dist/tex/luatex/luaotfload/luaotfload-log.lua
 INPUT /usr/local/texlive/2025/texmf-dist/tex/luatex/luaotfload/fontloader-basics-gen.lua
-OUTPUT /Users/ana.appy/Library/texlive/2025/texmf-var/m_t_x_t_e_s_t.tmp
+OUTPUT /Users/luanmaitan/Library/texlive/2025/texmf-var/m_t_x_t_e_s_t.tmp
 INPUT /usr/local/texlive/2025/texmf-dist/tex/luatex/luaotfload/luaotfload-parsers.lua
 INPUT /usr/local/texlive/2025/texmf-dist/tex/luatex/luaotfload/luaotfload-configuration.lua
 INPUT /usr/local/texlive/2025/texmf-dist/tex/luatex/luaotfload/luaotfload-status.lua
@@ -69,8 +69,8 @@ INPUT /usr/local/texlive/2025/texmf-dist/tex/latex/l3packages/xparse/xparse.sty
 INPUT /usr/local/texlive/2025/texmf-dist/tex/latex/etoolbox/etoolbox.sty
 INPUT /usr/local/texlive/2025/texmf-dist/tex/generic/iftex/iftex.sty
 INPUT /usr/local/texlive/2025/texmf-dist/tex/latex/memoir/mem11.clo
-INPUT /Users/ana.appy/Library/texlive/2025/texmf-var/luatex-cache/generic/names/luaotfload-names.luc.gz
-INPUT /Users/ana.appy/Library/texlive/2025/texmf-var/luatex-cache/generic/fonts/otl/lmroman10-regular.luc
+INPUT /Users/luanmaitan/Library/texlive/2025/texmf-var/luatex-cache/generic/names/luaotfload-names.luc.gz
+INPUT /Users/luanmaitan/Library/texlive/2025/texmf-var/luatex-cache/generic/fonts/otl/lmroman10-regular.luc
 INPUT /usr/local/texlive/2025/texmf-dist/tex/latex/tools/array.sty
 INPUT /usr/local/texlive/2025/texmf-dist/tex/latex/tools/dcolumn.sty
 INPUT /usr/local/texlive/2025/texmf-dist/tex/latex/tools/delarray.sty
@@ -84,7 +84,7 @@ INPUT /usr/local/texlive/2025/texmf-dist/tex/generic/gettitlestring/gettitlestri
 INPUT /usr/local/texlive/2025/texmf-dist/tex/latex/kvoptions/kvoptions.sty
 INPUT /usr/local/texlive/2025/texmf-dist/tex/latex/graphics/keyval.sty
 INPUT /usr/local/texlive/2025/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty
-INPUT /Users/ana.appy/Library/texlive/2025/texmf-var/luatex-cache/generic/fonts/otl/lmroman9-regular.luc
+INPUT /Users/luanmaitan/Library/texlive/2025/texmf-var/luatex-cache/generic/fonts/otl/lmroman9-regular.luc
 INPUT /usr/local/texlive/2025/texmf-dist/tex/latex/tools/verbatim.sty
 INPUT /usr/local/texlive/2025/texmf-dist/tex/latex/base/shortvrb.sty
 INPUT /usr/local/texlive/2025/texmf-dist/tex/latex/textcase/textcase.sty
@@ -104,7 +104,7 @@ INPUT /usr/local/texlive/2025/texmf-dist/tex/latex/fontspec/fontspec.lua
 INPUT /usr/local/texlive/2025/texmf-dist/tex/latex/fontspec/fontspec-luatex.sty
 INPUT /usr/local/texlive/2025/texmf-dist/tex/latex/base/fontenc.sty
 INPUT /usr/local/texlive/2025/texmf-dist/tex/latex/fontspec/fontspec.cfg
-INPUT /Users/ana.appy/Library/texlive/2025/texmf-var/luatex-cache/generic/fonts/otl/lmroman10-bold.luc
+INPUT /Users/luanmaitan/Library/texlive/2025/texmf-var/luatex-cache/generic/fonts/otl/lmroman10-bold.luc
 INPUT /usr/local/texlive/2025/texmf-dist/tex/latex/lineno/lineno.sty
 INPUT /usr/local/texlive/2025/texmf-dist/tex/latex/lipsum/lipsum.sty
 INPUT /usr/local/texlive/2025/texmf-dist/tex/latex/l3packages/l3keys2e/l3keys2e.sty
@@ -216,14 +216,14 @@ INPUT /usr/local/texlive/2025/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libr
 INPUT /usr/local/texlive/2025/texmf-dist/tex/generic/babel/locale/pt/babel-portuguese.tex
 INPUT /usr/local/texlive/2025/texmf-dist/tex/generic/babel/locale/pt/babel-pt.ini
 INPUT /usr/local/texlive/2025/texmf-dist/tex/generic/babel/babel-transforms.lua
-INPUT /Users/ana.appy/Library/texlive/2025/texmf-var/luatex-cache/generic/fonts/otl/formular-regular-mi.luc
-INPUT /Users/ana.appy/Library/texlive/2025/texmf-var/luatex-cache/generic/fonts/otl/formular-bold-mi.luc
-INPUT /Users/ana.appy/Library/texlive/2025/texmf-var/luatex-cache/generic/names/luaotfload-lookup-cache.luc
-INPUT /Users/ana.appy/Library/texlive/2025/texmf-var/luatex-cache/generic/fonts/otl/formular-light.luc
-INPUT /Users/ana.appy/Library/texlive/2025/texmf-var/luatex-cache/generic/fonts/otl/linlibertine-r.luc
-INPUT /Users/ana.appy/Library/texlive/2025/texmf-var/luatex-cache/generic/fonts/otl/linlibertine-rbi.luc
-INPUT /Users/ana.appy/Library/texlive/2025/texmf-var/luatex-cache/generic/fonts/otl/linlibertine-rb.luc
-INPUT /Users/ana.appy/Library/texlive/2025/texmf-var/luatex-cache/generic/fonts/otl/linlibertine-ri.luc
+INPUT /Users/luanmaitan/Library/texlive/2025/texmf-var/luatex-cache/generic/fonts/otl/formular-regular-mi.luc
+INPUT /Users/luanmaitan/Library/texlive/2025/texmf-var/luatex-cache/generic/fonts/otl/formular-bold-mi.luc
+INPUT /Users/luanmaitan/Library/texlive/2025/texmf-var/luatex-cache/generic/names/luaotfload-lookup-cache.luc
+INPUT /Users/luanmaitan/Library/texlive/2025/texmf-var/luatex-cache/generic/fonts/otl/formular-light.luc
+INPUT /Users/luanmaitan/Library/texlive/2025/texmf-var/luatex-cache/generic/fonts/otl/linlibertine-r.luc
+INPUT /Users/luanmaitan/Library/texlive/2025/texmf-var/luatex-cache/generic/fonts/otl/linlibertine-rbi.luc
+INPUT /Users/luanmaitan/Library/texlive/2025/texmf-var/luatex-cache/generic/fonts/otl/linlibertine-rb.luc
+INPUT /Users/luanmaitan/Library/texlive/2025/texmf-var/luatex-cache/generic/fonts/otl/linlibertine-ri.luc
 INPUT ./LIVRO.aux
 INPUT ./INPUTS.aux
 OUTPUT LIVRO.aux
@@ -236,8 +236,8 @@ INPUT ./INPUTS.tex
 INPUT ./1-fronte.tex
 INPUT ./MI_BALLESTER_ARVORE_ABERTURA.png
 INPUT ./MI_BALLESTER_ARVORE_ABERTURA.png
-INPUT /Users/ana.appy/Library/texlive/2025/texmf-var/luatex-cache/generic/fonts/otl/lmmono10-regular.luc
-INPUT /Users/ana.appy/Library/texlive/2025/texmf-var/luatex-cache/generic/fonts/otl/lmmono8-regular.luc
+INPUT /Users/luanmaitan/Library/texlive/2025/texmf-var/luatex-cache/generic/fonts/otl/lmmono10-regular.luc
+INPUT /Users/luanmaitan/Library/texlive/2025/texmf-var/luatex-cache/generic/fonts/otl/lmmono8-regular.luc
 OUTPUT LIVRO.pdf
 INPUT /usr/local/texlive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map
 INPUT ./MI_BALLESTER_ARVORE_ABERTURA.png
@@ -251,10 +251,10 @@ INPUT /usr/local/texlive/2025/texmf-dist/fonts/tfm/public/cm/cmr7.tfm
 INPUT /usr/local/texlive/2025/texmf-dist/tex/latex/microtype/mt-cmr.cfg
 INPUT /usr/local/texlive/2025/texmf-dist/fonts/tfm/public/cm/cmr5.tfm
 INPUT ./3-rosto.tex
-INPUT /Users/ana.appy/Library/texlive/2025/texmf-var/luatex-cache/generic/fonts/otl/times-new-roman.luc
-INPUT /Users/ana.appy/Library/texlive/2025/texmf-var/luatex-cache/generic/fonts/otl/timesbi.luc
-INPUT /Users/ana.appy/Library/texlive/2025/texmf-var/luatex-cache/generic/fonts/otl/timesbd.luc
-INPUT /Users/ana.appy/Library/texlive/2025/texmf-var/luatex-cache/generic/fonts/otl/timesi.luc
+INPUT /Users/luanmaitan/Library/texlive/2025/texmf-var/luatex-cache/generic/fonts/otl/times-new-roman.luc
+INPUT /Users/luanmaitan/Library/texlive/2025/texmf-var/luatex-cache/generic/fonts/otl/times-new-roman-bold-italic.luc
+INPUT /Users/luanmaitan/Library/texlive/2025/texmf-var/luatex-cache/generic/fonts/otl/times-new-roman-bold.luc
+INPUT /Users/luanmaitan/Library/texlive/2025/texmf-var/luatex-cache/generic/fonts/otl/times-new-roman-italic.luc
 INPUT ./PRETAS.tex
 INPUT ./LIVRO.toc
 INPUT ./NOTA.tex
@@ -277,7 +277,7 @@ INPUT /usr/local/texlive/2025/texmf-dist/fonts/tfm/arkandis/adforn/OrnementsADF.
 INPUT /usr/local/texlive/2025/texmf-dist/fonts/tfm/public/cm/cmmi9.tfm
 INPUT /usr/local/texlive/2025/texmf-dist/fonts/tfm/public/cm/cmsy9.tfm
 INPUT /usr/local/texlive/2025/texmf-dist/fonts/tfm/public/cm/cmr9.tfm
-INPUT /Users/ana.appy/Library/texlive/2025/texmf-var/luatex-cache/generic/fonts/otl/lmmono9-regular.luc
+INPUT /Users/luanmaitan/Library/texlive/2025/texmf-var/luatex-cache/generic/fonts/otl/lmmono9-regular.luc
 OUTPUT LIVRO.toc
 INPUT ./LIVRO.aux
 INPUT ./INPUTS.aux
