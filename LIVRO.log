@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.21.0 (TeX Live 2025)  (format=lualatex 2025.8.6)  3 AUG 2026 14:27
+This is LuaHBTeX, Version 1.21.0 (TeX Live 2025)  (format=lualatex 2025.8.6)  5 AUG 2026 15:58
  restricted system commands enabled.
 **LIVRO.tex
 (./LIVRO.tex
@@ -1596,7 +1596,7 @@ Package lettrine.sty Info: Targeted height = 18.6589pt
 Package lettrine.sty Info: Targeted height = 18.6589pt
 (lettrine.sty)             (for loversize=0, accent excluded),
 (lettrine.sty)             Lettrine height = 18.8017pt (O);
-(lettrine.sty)             reported on input line 514.
+(lettrine.sty)             reported on input line 513.
 
 
 [37
@@ -1613,7 +1613,7 @@ Package lettrine.sty Info: Targeted height = 18.6589pt
 Package lettrine.sty Info: Targeted height = 18.6589pt
 (lettrine.sty)             (for loversize=0, accent excluded),
 (lettrine.sty)             Lettrine height = 18.48738pt (N);
-(lettrine.sty)             reported on input line 624.
+(lettrine.sty)             reported on input line 623.
 
 
 [41]
@@ -1624,7 +1624,7 @@ Package lettrine.sty Info: Targeted height = 18.6589pt
 Package lettrine.sty Info: Targeted height = 18.6589pt
 (lettrine.sty)             (for loversize=0, accent excluded),
 (lettrine.sty)             Lettrine height = 18.48738pt (Ɨ);
-(lettrine.sty)             reported on input line 649.
+(lettrine.sty)             reported on input line 648.
 
 
 [43]
@@ -1635,7 +1635,7 @@ Package lettrine.sty Info: Targeted height = 18.6589pt
 Package lettrine.sty Info: Targeted height = 18.6589pt
 (lettrine.sty)             (for loversize=0, accent excluded),
 (lettrine.sty)             Lettrine height = 23.43068pt (É);
-(lettrine.sty)             reported on input line 677.
+(lettrine.sty)             reported on input line 676.
 
 
 [45]
@@ -1644,7 +1644,7 @@ Package lettrine.sty Info: Targeted height = 18.6589pt
 Package lettrine.sty Info: Targeted height = 18.6589pt
 (lettrine.sty)             (for loversize=0, accent excluded),
 (lettrine.sty)             Lettrine height = 18.8017pt (O);
-(lettrine.sty)             reported on input line 741.
+(lettrine.sty)             reported on input line 740.
 
 
 [47
@@ -1655,9 +1655,9 @@ Package lettrine.sty Info: Targeted height = 18.6589pt
 Package lettrine.sty Info: Targeted height = 18.6589pt
 (lettrine.sty)             (for loversize=0, accent excluded),
 (lettrine.sty)             Lettrine height = 18.54453pt (E);
-(lettrine.sty)             reported on input line 803.
+(lettrine.sty)             reported on input line 802.
 
-Underfull \hbox (badness 6364) in paragraph at lines 823--826
+Underfull \hbox (badness 6364) in paragraph at lines 822--825
 []\TU/LinuxLibertineO(0)/m/n/10.95 Sur-gi-ram as onças--suçuaranas, as onças-
 -suçuaranas-
  []
@@ -1672,7 +1672,7 @@ Underfull \hbox (badness 6364) in paragraph at lines 823--826
 Package lettrine.sty Info: Targeted height = 18.6589pt
 (lettrine.sty)             (for loversize=0, accent excluded),
 (lettrine.sty)             Lettrine height = 18.48738pt (Ɨ);
-(lettrine.sty)             reported on input line 856.
+(lettrine.sty)             reported on input line 855.
 
 
 [51
@@ -1683,7 +1683,7 @@ Package lettrine.sty Info: Targeted height = 18.6589pt
 Package lettrine.sty Info: Targeted height = 18.6589pt
 (lettrine.sty)             (for loversize=0, accent excluded),
 (lettrine.sty)             Lettrine height = 18.8017pt (A);
-(lettrine.sty)             reported on input line 917.
+(lettrine.sty)             reported on input line 916.
 
 
 [53
@@ -1708,7 +1708,7 @@ Package lettrine.sty Info: Targeted height = 18.6589pt
 Package lettrine.sty Info: Targeted height = 18.6589pt
 (lettrine.sty)             (for loversize=0, accent excluded),
 (lettrine.sty)             Lettrine height = 18.8017pt (A);
-(lettrine.sty)             reported on input line 1179.
+(lettrine.sty)             reported on input line 1178.
 
 
 [61]
@@ -1725,12 +1725,12 @@ Package lettrine.sty Info: Targeted height = 18.6589pt
 
 LaTeX Font Warning: Font shape `TU/Formular-regular-mi.otf(0)/m/it' undefined
 (Font)              using `TU/Formular-regular-mi.otf(0)/m/n' instead on input 
-line 1434.
+line 1433.
 
 Package lettrine.sty Info: Targeted height = 18.6589pt
 (lettrine.sty)             (for loversize=0, accent excluded),
 (lettrine.sty)             Lettrine height = 18.48738pt (H);
-(lettrine.sty)             reported on input line 1436.
+(lettrine.sty)             reported on input line 1435.
 
 
 [67
@@ -1743,7 +1743,7 @@ Package lettrine.sty Info: Targeted height = 18.6589pt
 Package lettrine.sty Info: Targeted height = 18.6589pt
 (lettrine.sty)             (for loversize=0, accent excluded),
 (lettrine.sty)             Lettrine height = 18.48738pt (Y);
-(lettrine.sty)             reported on input line 1459.
+(lettrine.sty)             reported on input line 1458.
 
 
 [69]
@@ -1754,7 +1754,7 @@ Package lettrine.sty Info: Targeted height = 18.6589pt
 Package lettrine.sty Info: Targeted height = 18.6589pt
 (lettrine.sty)             (for loversize=0, accent excluded),
 (lettrine.sty)             Lettrine height = 18.8017pt (A);
-(lettrine.sty)             reported on input line 1481.
+(lettrine.sty)             reported on input line 1480.
 
 
 [71]
@@ -1765,7 +1765,7 @@ Package lettrine.sty Info: Targeted height = 18.6589pt
 Package lettrine.sty Info: Targeted height = 18.6589pt
 (lettrine.sty)             (for loversize=0, accent excluded),
 (lettrine.sty)             Lettrine height = 18.48738pt (X);
-(lettrine.sty)             reported on input line 1508.
+(lettrine.sty)             reported on input line 1507.
 
 
 [73]
@@ -1776,7 +1776,7 @@ Package lettrine.sty Info: Targeted height = 18.6589pt
 Package lettrine.sty Info: Targeted height = 18.6589pt
 (lettrine.sty)             (for loversize=0, accent excluded),
 (lettrine.sty)             Lettrine height = 18.8017pt (Q);
-(lettrine.sty)             reported on input line 1534.
+(lettrine.sty)             reported on input line 1533.
 
 
 [75]
@@ -1787,7 +1787,7 @@ Package lettrine.sty Info: Targeted height = 18.6589pt
 Package lettrine.sty Info: Targeted height = 18.6589pt
 (lettrine.sty)             (for loversize=0, accent excluded),
 (lettrine.sty)             Lettrine height = 18.8017pt (S);
-(lettrine.sty)             reported on input line 1549.
+(lettrine.sty)             reported on input line 1548.
 
 
 [77]
@@ -1798,7 +1798,7 @@ Package lettrine.sty Info: Targeted height = 18.6589pt
 Package lettrine.sty Info: Targeted height = 18.6589pt
 (lettrine.sty)             (for loversize=0, accent excluded),
 (lettrine.sty)             Lettrine height = 18.8017pt (Q);
-(lettrine.sty)             reported on input line 1562.
+(lettrine.sty)             reported on input line 1561.
 
 
 [79]
@@ -1809,7 +1809,7 @@ Package lettrine.sty Info: Targeted height = 18.6589pt
 Package lettrine.sty Info: Targeted height = 18.6589pt
 (lettrine.sty)             (for loversize=0, accent excluded),
 (lettrine.sty)             Lettrine height = 18.48738pt (H);
-(lettrine.sty)             reported on input line 1584.
+(lettrine.sty)             reported on input line 1583.
 ) (./Y-publicidade.tex
 
 [81]
@@ -1870,15 +1870,15 @@ LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 )
 
 Here is how much of LuaTeX's memory you used:
- 25391 strings out of 475506
+ 25390 strings out of 475506
  156333,1373583 words of node,token memory allocated
- 4684 words of node memory still in use:
+ 4668 words of node memory still in use:
    7 hlist, 1 vlist, 1 rule, 72 disc, 1 local_par, 12 glue, 6 kern, 1 penalty, 1
- margin_kern, 152 glyph, 591 attribute, 187 glue_spec, 194 attribute_list, 3 sha
+ margin_kern, 152 glyph, 585 attribute, 187 glue_spec, 192 attribute_list, 3 sha
 pe, 5 write, 4 pdf_colorstack nodes
-   avail lists: 1:7,2:22717,3:531,4:249,5:1186,6:196,7:7441,8:3,9:861,10:32,11:5
+   avail lists: 1:8,2:22717,3:532,4:249,5:1183,6:197,7:7441,8:3,9:861,10:32,11:5
 79
- 47678 multiletter control sequences out of 65536+600000
+ 47677 multiletter control sequences out of 65536+600000
  106 fonts using 25347927 bytes
  85i,16n,99p,1375b,652s stack positions out of 10000i,1000n,20000p,200000b,200000s
 {/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/adforn/OrnementsADF.enc}</Sy
@@ -1891,7 +1891,7 @@ onts/Formular-bold-mi.otf></usr/local/texlive/2025/texmf-dist/fonts/opentype/pub
 lic/lm/lmmono8-regular.otf></usr/local/texlive/2025/texmf-dist/fonts/type1/arkan
 dis/adforn/OrnementsADF.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/publ
 ic/amsfonts/latxfont/lcirclew.pfb>
-Output written on LIVRO.pdf (88 pages, 711635 bytes).
+Output written on LIVRO.pdf (88 pages, 711613 bytes).
 
 PDF statistics: 342 PDF objects out of 1000 (max. 8388607)
  225 compressed objects within 3 object streams
